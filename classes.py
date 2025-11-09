@@ -16,11 +16,11 @@ class Ship:
         else: self.orientation = orientation
         if player == None: self.player = 1
         else: self.player = player
-        self.image_standard = pygame.image.load("spaceship.png")
-        self.image_forward = pygame.image.load("spaceship - forward.png")
-        self.image_back = pygame.image.load("spaceship - back.png")
-        self.image_left = pygame.image.load("spaceship - left.png")
-        self.image_right = pygame.image.load("spaceship - right.png")
+        self.image_standard = pygame.image.load("models/spaceship.png")
+        self.image_forward = pygame.image.load("models/spaceship - forward.png")
+        self.image_back = pygame.image.load("models/spaceship - back.png")
+        self.image_left = pygame.image.load("models/spaceship - left.png")
+        self.image_right = pygame.image.load("models/spaceship - right.png")
         self.image = self.image_standard
         self.laser_battery = 30
         self.laser_cost = 10
